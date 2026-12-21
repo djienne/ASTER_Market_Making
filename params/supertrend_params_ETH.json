@@ -1,0 +1,16 @@
+{
+    "best_parameters": {
+        "atr_period": 100,
+        "atr_multiplier": 8.400000000000002
+    },
+    "backtest_performance": {
+        "sharpe_ratio": 0.19706457705574362,
+        "cumulative_return_pct": 44.037917768735824,
+        "trades": 67
+    },
+    "current_signal": {
+        "trend": -1,
+        "interval": "5m",
+        "timestamp_utc": "2026-04-16T14:05:00"
+    }
+}

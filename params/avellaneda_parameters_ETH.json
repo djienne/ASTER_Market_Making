@@ -1,0 +1,59 @@
+{
+    "ticker": "ETH",
+    "timestamp": "2026-04-16T14:05:34.892872",
+    "spread_limits_bps": {
+        "min": 5.0,
+        "max": 200.0
+    },
+    "market_data": {
+        "mid_price": 2297.9288978250747,
+        "sigma": 0.06321948665454889,
+        "A_buy": 1.545818744585736,
+        "k_buy": 0.6949594088362596,
+        "A_sell": 0.1295773889923111,
+        "k_sell": 1.1911826704300958,
+        "garch_sigma": NaN,
+        "rolling_sigma": 0.06321948665454889
+    },
+    "optimal_parameters": {
+        "gamma": 1.0,
+        "time_horizon_days": 0.010416666666666666
+    },
+    "current_state": {
+        "inventory": 0,
+        "minutes_window": 5,
+        "ma_window": 6
+    },
+    "calculated_values": {
+        "reservation_price": 2297.9288978250747,
+        "gap": 0.0
+    },
+    "limit_orders": {
+        "ask_price": 2343.887475781576,
+        "bid_price": 2251.9703198685734,
+        "delta_a": 45.95857795650149,
+        "delta_b": 45.95857795650149,
+        "delta_a_bps": 200.0,
+        "delta_b_bps": 200.0,
+        "delta_a_percent": 2.0,
+        "delta_b_percent": 2.0,
+        "raw_ask_price": 2408.7397383900316,
+        "raw_bid_price": 2187.4001231168145,
+        "raw_delta_a": 110.8108405649567,
+        "raw_delta_b": 110.52877470826024,
+        "raw_delta_a_bps": 482.2204928526555,
+        "raw_delta_b_bps": 480.99301424370714
+    },
+    "warnings": [
+        "WARNING: Ask spread 482.22 bps was outside the configured 5.00-200.00 bps range and was clamped to 200.00 bps.",
+        "WARNING: Bid spread 480.99 bps was outside the configured 5.00-200.00 bps range and was clamped to 200.00 bps."
+    ],
+    "backtest_performance": {
+        "avg_pnl": 0.0,
+        "total_buys": 0,
+        "total_sells": 0,
+        "avg_buys_per_period": 0.0,
+        "avg_sells_per_period": 0.0,
+        "total_trades": 0
+    }
+}
